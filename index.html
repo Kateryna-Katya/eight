@@ -19,35 +19,40 @@
 
 <body>
 
-    <header class="header">
-        <div class="container header__container">
-            <a href="./#home" class="logo">
-                <span class="logo__icon"><i data-lucide="layers"></i></span>
-                <span class="logo__text">
-                    <?= $domainTitle ?>
-                </span>
-            </a>
+<header class="header">
+    <div class="container header__container">
+        <a href="./#home" class="logo">
+            <div class="logo__icon">
+                <i data-lucide="shield-half"></i>
+            </div>
+            <span class="logo__text">
+                <?= $domainTitle ?>
+            </span>
+        </a>
 
-            <nav class="nav" id="nav-menu">
-                <ul class="nav__list">
-                    <li><a href="./#home" class="nav__link">Главная</a></li>
-                    <li><a href="./#courses" class="nav__link">Программы</a></li>
-                    <li><a href="./#tech" class="nav__link">Технологии</a></li>
-                    <li><a href="./#about" class="nav__link">О нас</a></li>
-                    <li><a href="./#faq" class="nav__link">FAQ</a></li>
-                </ul>
-            </nav>
+        <nav class="nav" id="nav-menu">
+            <ul class="nav__list">
+                <li><a href="./#home" class="nav__link">Центр</a></li>
+                <li><a href="./#courses" class="nav__link">Стек</a></li>
+                <li><a href="./#tech" class="nav__link">Инфраструктура</a></li>
+                <li><a href="./#about" class="nav__link">Экспертиза</a></li>
+                <li><a href="./#faq" class="nav__link">Support</a></li>
+            </ul>
+        </nav>
 
+        <div class="header__actions">
             <a href="./#contact" class="btn btn--primary header__btn">
-                <span>Связаться</span>
-                <i data-lucide="arrow-up-right"></i>
+                <span>Запросить доступ</span>
+                <i data-lucide="terminal"></i>
             </a>
-
-            <button class="burger" id="burger-btn" aria-label="Menu">
-                <span></span>
-            </button>
         </div>
-    </header>
+
+        <button class="burger" id="burger-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
 
     <main>
 <section class="hero" id="home">
@@ -57,77 +62,80 @@
 
     <div class="container hero__container">
         <div class="hero__content">
-            <div class="badge fade-in">Технология нового поколения</div>
+            <div class="badge fade-in">Будущее в ручном управлении</div>
             <h1 class="hero__title fade-in">
-                Инновации <span class="text-gradient">на пальцах</span> — учитесь будущему сегодня
+                Взламывайте <span class="text-gradient">границы возможного</span> — AI-прогресс для каждого
             </h1>
             <p class="hero__subtitle fade-in">
-                Переосмыслите подход к развитию. Платформа года, объединяющая AI-инструменты для реальных задач и
-                пошаговый путь, понятный каждому.
+                Забудьте о сложных инструкциях. Мы создали экосистему, где нейросети решают рутинные задачи, пока вы
+                фокусируетесь на главном. Понятный путь от новичка до профи в один клик.
             </p>
             <div class="hero__btns fade-in">
-                <a href="#contact" class="btn btn--primary btn--lg">Начать сейчас</a>
-                <a href="#about" class="btn btn--outline">Узнать детали</a>
+                <a href="#contact" class="btn btn--primary btn--lg">Запустить прогресс</a>
+                <a href="#about" class="btn btn--outline">Посмотреть стек</a>
             </div>
         </div>
 
         <div class="hero__viz fade-in-right">
             <div class="viz-card">
-                <div class="viz-card__icon"><i data-lucide="cpu"></i></div>
+                <div class="viz-card__icon"><i data-lucide="zap"></i></div>
                 <div class="viz-card__info">
-                    <span class="viz-card__label">Infrastructure</span>
-                    <span class="viz-card__value">Active EU</span>
+                    <span class="viz-card__label">Neural Engine</span>
+                    <span class="viz-card__value">v2.0 Turbo</span>
                 </div>
             </div>
             <div class="hero__image-wrapper">
-                <img src="/img/three.jpg" alt="Innovation" class="hero__img">
+                <img src="/img/three.jpg" alt="AI Interface" class="hero__img">
                 <div class="hero__floating-element"></div>
             </div>
         </div>
     </div>
 </section>
 <section class="programs" id="courses">
-    <div class="programs__bg" style="background-image: url('/img/two.jpg');"></div>
-    <div class="programs__overlay"></div>
+    <div class="programs__bg" style="background-image: url('/img/two.jpg'); opacity: 0.4;"></div>
+    <div class="programs__overlay" style="background: linear-gradient(to right, var(--color-bg), transparent);"></div>
 
     <div class="container programs__container">
         <div class="programs__content">
-            <div class="badge badge--light fade-in">Стратегия роста</div>
+            <div class="badge badge--light fade-in">Ваш технологический стек</div>
             <h2 class="section-title text-white fade-in">
-                Программы, которые меняют правила игры
+                Инструменты, которые <span class="text-gradient">диктуют правила</span>
             </h2>
             <p class="section-subtitle text-gray-300 fade-in">
-                Откройте новые возможности с технологиями нового поколения. Наши методики доказали эффективность и
-                позволяют построить карьеру, которая работает на вас.
+                Мы не просто обучаем — мы передаем готовую архитектуру для масштабирования в цифровой среде 2026 года.
+                Внедряйте решения, которые экономят годы ручного труда.
             </p>
 
             <ul class="programs__list text-white fade-in-right">
                 <li class="programs__item">
-                    <i data-lucide="brain-circuit" class="programs__icon"></i>
+                    <i data-lucide="layers" class="programs__icon"></i>
                     <div>
-                        <h3 class="programs__item-title">AI-инструменты для реальных задач</h3>
-                        <p class="programs__item-desc">Практики, применимые уже сегодня для автоматизации и роста.</p>
+                        <h3 class="programs__item-title">Прикладной нейро-инжиниринг</h3>
+                        <p class="programs__item-desc">Автоматизация бизнес-процессов любой сложности с помощью
+                            кастомных AI-агентов.</p>
                     </div>
                 </li>
                 <li class="programs__item">
-                    <i data-lucide="blocks" class="programs__icon"></i>
+                    <i data-lucide="shield-check" class="programs__icon"></i>
                     <div>
-                        <h3 class="programs__item-title">Передовая цифровая инфраструктура</h3>
-                        <p class="programs__item-desc">Пошаговый путь к пониманию сложных систем без опыта.</p>
+                        <h3 class="programs__item-title">Устойчивая IT-инфраструктура</h3>
+                        <p class="programs__item-desc">Развертывание и управление системами, которые работают стабильно
+                            даже при пиковых нагрузках.</p>
                     </div>
                 </li>
                 <li class="programs__item">
-                    <i data-lucide="trending-up" class="programs__icon"></i>
+                    <i data-lucide="rocket" class="programs__icon"></i>
                     <div>
-                        <h3 class="programs__item-title">Технология для пассивного дохода</h3>
-                        <p class="programs__item-desc">Оцените перспективы проекта и расширьте горизонты развития.</p>
+                        <h3 class="programs__item-title">Алгоритмы пассивного роста</h3>
+                        <p class="programs__item-desc">Создание самооптимизирующихся проектов с минимальным участием
+                            человека.</p>
                     </div>
                 </li>
             </ul>
 
             <div class="fade-in" style="margin-top: 40px;">
                 <a href="#contact" class="btn btn--primary btn--lg">
-                    Оценить перспективы
+                    Запросить Roadmap
                 </a>
             </div>
         </div>
@@ -136,38 +144,30 @@
 <section class="tech" id="tech">
     <div class="container">
         <div class="tech__header">
-            <div class="badge fade-up">Инновационная технология</div>
-            <h2 class="section-title fade-up">Решения, которые <span class="text-gradient">меняют правила</span> игры
-            </h2>
+            <div class="badge fade-up">Экосистема будущего</div>
+            <h2 class="section-title fade-up">Технологический <span class="text-gradient">фундамент</span></h2>
         </div>
 
         <div class="tech__grid">
             <div class="tech-card fade-up">
-                <div class="tech-card__icon"><i data-lucide="cpu"></i></div>
-                <h3 class="tech-card__title">AI-инструменты</h3>
-                <p class="tech-card__text">Интеграция нейросетей для решения реальных задач бизнеса и обучения без
-                    лишней сложности.</p>
+                <div class="tech-card__icon"><i data-lucide="brain-cog"></i></div>
+                <h3 class="tech-card__title">Neural Integration</h3>
+                <p class="tech-card__text">Бесшовная прошивка бизнес-логики нейросетями последнего поколения без
+                    написания кода.</p>
             </div>
 
             <div class="tech-card fade-up" style="transition-delay: 0.1s;">
-                <div class="tech-card__icon"><i data-lucide="shield-check"></i></div>
-                <h3 class="tech-card__title">Безопасная среда</h3>
-                <p class="tech-card__text">Передовая цифровая инфраструктура, защищающая ваши данные на всех этапах
-                    взаимодействия.</p>
+                <div class="tech-card__icon"><i data-lucide="fingerprint"></i></div>
+                <h3 class="tech-card__title">Zero-Trust Security</h3>
+                <p class="tech-card__text">Многоуровневое шифрование и протоколы защиты данных, соответствующие
+                    стандартам 2026 года.</p>
             </div>
 
             <div class="tech-card fade-up" style="transition-delay: 0.2s;">
-                <div class="tech-card__icon"><i data-lucide="cloud-lightning"></i></div>
-                <h3 class="tech-card__title">Облачный старт</h3>
-                <p class="tech-card__text">Подключение занимает 2 минуты. Доступ к платформе открыт из любой точки
-                    Европы 24/7.</p>
-            </div>
-
-            <div class="tech-card fade-up" style="transition-delay: 0.3s;">
-                <div class="tech-card__icon"><i data-lucide="database"></i></div>
-                <h3 class="tech-card__title">Big Data Анализ</h3>
-                <p class="tech-card__text">Методологии, доказавшие эффективность в управлении большими массивами
-                    информации.</p>
+                <div class="tech-card__icon"><i data-lucide="zap"></i></div>
+                <h3 class="tech-card__title">Instant Deploy</h3>
+                <p class="tech-card__text">Развертывание персональной рабочей среды за 120 секунд. Мгновенный отклик из
+                    любой точки мира.</p>
             </div>
         </div>
     </div>
@@ -175,39 +175,47 @@
 <section class="about" id="about">
     <div class="container about__container">
         <div class="about__image fade-up">
-            <img src="/img/one.jpg" alt="Our Mission">
+            <img src="/img/one.jpg" alt="Our Expertise" class="about__img-main">
             <div class="about__experience">
                 <span class="about__exp-number">10+</span>
-                <span class="about__exp-text">Лет опыта в IT</span>
+                <span class="about__exp-text">Лет в авангарде IT</span>
             </div>
         </div>
 
         <div class="about__content">
-            <div class="badge fade-up">Проверенный партнер</div>
-            <h2 class="section-title fade-up">Постройте карьеру, которая <span class="text-gradient">работает на
-                    вас</span></h2>
+            <div class="badge fade-up">Архитекторы цифрового успеха</div>
+            <h2 class="section-title fade-up">Ваша карьера на <span class="text-gradient">автопилоте будущего</span>
+            </h2>
+
             <p class="about__text fade-up">
-                <?= $domainTitle ?> — это больше, чем просто образовательная платформа. Мы создали среду, где передовая
-                цифровая инфраструктура встречается с человеческим подходом к обучению.
+                <?= $domainTitle ?> — это не просто курсы, это высокотехнологичный инкубатор. Мы соединили мощь
+                нейросетевых вычислений с практическим опытом, чтобы вы получили не просто знания, а работающие
+                бизнес-инструменты.
             </p>
             <p class="about__text fade-up">
-                Наш пошаговый путь понятен каждому: от новичка до профи. Мы предлагаем решения, которые меняют правила
-                игры в индустрии, обеспечивая экспертную поддержку на всех этапах вашего развития.
+                Наш алгоритм адаптивного обучения устраняет барьеры: вы пропускаете сухую теорию и сразу переходите к
+                управлению сложными системами. Это кратчайший путь к экспертности в эпоху AI.
             </p>
 
             <div class="about__stats grid-2 fade-up">
                 <div class="stat-item">
-                    <h4 class="stat-item__title">Легко разобраться</h4>
-                    <p class="stat-item__desc">Без опыта и лишней теории.</p>
+                    <div class="stat-item__header">
+                        <i data-lucide="zap" class="stat-icon"></i>
+                        <h4 class="stat-item__title">Low-Code Старт</h4>
+                    </div>
+                    <p class="stat-item__desc">Вход в профессию без многолетнего кодинга.</p>
                 </div>
                 <div class="stat-item">
-                    <h4 class="stat-item__title">Поддержка</h4>
-                    <p class="stat-item__desc">Эксперты на связи 24/7.</p>
+                    <div class="stat-item__header">
+                        <i data-lucide="headset" class="stat-icon"></i>
+                        <h4 class="stat-item__title">Smart-Менторство</h4>
+                    </div>
+                    <p class="stat-item__desc">Прямая связь с архитекторами систем 24/7.</p>
                 </div>
             </div>
 
-            <div class="fade-up">
-                <a href="#contact" class="btn btn--primary">Бесплатная консультация</a>
+            <div class="fade-up" style="margin-top: 32px;">
+                <a href="#contact" class="btn btn--primary">Получить доступ к стеку</a>
             </div>
         </div>
     </div>
@@ -215,54 +223,58 @@
 <section class="faq" id="faq">
     <div class="container">
         <div class="faq__header text-center">
-            <div class="badge fade-up">Информационные фразы</div>
-            <h2 class="section-title fade-up">Популярные вопросы</h2>
-            <p class="section-subtitle fade-up">Детали на сайте и экспертная поддержка на всех этапах вашего обучения.
+            <div class="badge fade-up">База знаний</div>
+            <h2 class="section-title fade-up">Ответы на <span class="text-gradient">важные вопросы</span></h2>
+            <p class="section-subtitle fade-up">
+                Все, что нужно знать о входе в экосистему
+                <?= $domainTitle ?> и масштабировании ваших навыков.
             </p>
         </div>
 
         <div class="faq__grid fade-up">
             <div class="faq-item">
                 <button class="faq-item__trigger">
-                    <span>Как быстро я смогу начать обучение?</span>
+                    <span>Сколько времени занимает старт?</span>
                     <i data-lucide="plus"></i>
                 </button>
                 <div class="faq-item__content">
-                    <p>Подключение занимает всего 2 минуты. Доступ к платформе открыт сразу после регистрации, и вы
-                        сможете оценить перспективы проекта без задержек.</p>
+                    <p>Активация учетной записи происходит мгновенно. Вы получаете полный доступ к инструментарию и
+                        первым модулям экосистемы в течение 120 секунд после верификации.</p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-item__trigger">
-                    <span>Нужен ли предварительный опыт в IT?</span>
+                    <span>Требуется ли бэкграунд в разработке?</span>
                     <i data-lucide="plus"></i>
                 </button>
                 <div class="faq-item__content">
-                    <p>Нет, в нашей программе легко разобраться без опыта. Мы предлагаем пошаговый путь, понятный
-                        каждому, с использованием AI-инструментов для реальных задач.</p>
+                    <p>Программа спроектирована по принципу "от простого к сложному". Благодаря встроенным
+                        AI-ассистентам, вы сможете решать архитектурные задачи, даже если никогда не писали код ранее.
+                    </p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-item__trigger">
-                    <span>Доступна ли платформа в моей стране?</span>
+                    <span>География работы платформы?</span>
                     <i data-lucide="plus"></i>
                 </button>
                 <div class="faq-item__content">
-                    <p>На данный момент платформа уже доступна в Европе. Предложение активно только в странах ЕС,
-                        включая Францию и Германию.</p>
+                    <p>На данный момент инфраструктура полностью развернута в европейском кластере (EU). Мы обеспечиваем
+                        минимальный пинг и соблюдение протоколов безопасности для пользователей из Франции, Германии и
+                        других стран ЕС.</p>
                 </div>
             </div>
 
             <div class="faq-item">
                 <button class="faq-item__trigger">
-                    <span>Предусмотрена ли поддержка в процессе?</span>
+                    <span>Как реализована система менторства?</span>
                     <i data-lucide="plus"></i>
                 </button>
                 <div class="faq-item__content">
-                    <p>Да, экспертная поддержка на всех этапах — наше ключевое преимущество. Вы можете получить
-                        бесплатную консультацию по всем вопросам в любое время.</p>
+                    <p>За каждым участником закрепляется линия приоритетной поддержки. Наши эксперты сопровождают вас в
+                        формате Live-чата, помогая внедрять технологии в реальные рабочие процессы.</p>
                 </div>
             </div>
         </div>
@@ -271,44 +283,54 @@
 <section class="contact" id="contact">
     <div class="container contact__container">
         <div class="contact__info fade-up">
-            <h2 class="section-title">Готовы <span class="text-gradient">начать?</span></h2>
-            <p class="contact__desc">Оставьте заявку на бесплатную консультацию, и наши эксперты свяжутся с вами в
-                ближайшее время.</p>
+            <h2 class="section-title">Финальный шаг к <span class="text-gradient">трансформации</span></h2>
+            <p class="contact__desc">
+                Зарезервируйте доступ к экосистеме. Наши технические специалисты проведут краткий брифинг, чтобы
+                подобрать оптимальный стек инструментов под ваши задачи.
+            </p>
 
-            <div class="contact__card">
-                <i data-lucide="info"></i>
-                <p>Ваши данные под защитой. Мы используем методологии, доказавшие эффективность в безопасности.</p>
+            <div class="contact__card"
+                style="background: rgba(16, 185, 129, 0.05); border-left: 4px solid var(--color-primary);">
+                <i data-lucide="shield-check" style="color: var(--color-primary);"></i>
+                <p>Ваша конфиденциальность — наш приоритет. Данные защищены по протоколу сквозного шифрования (AES-256).
+                </p>
             </div>
         </div>
 
         <div class="contact__form-wrapper fade-up">
             <form id="main-form" class="form">
                 <div class="form__group">
+                    <label class="form__label">Идентификация пользователя</label>
                     <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
                 </div>
                 <div class="form__group">
-                    <input type="email" name="email" class="form__input" placeholder="Email" required>
+                    <input type="email" name="email" class="form__input" placeholder="Корпоративный или личный Email"
+                        required>
                 </div>
                 <div class="form__group">
-                    <input type="tel" name="phone" class="form__input" id="phone-input" placeholder="Телефон" required
-                        title="Только цифры">
+                    <input type="tel" name="phone" class="form__input" id="phone-input" placeholder="Контактный телефон"
+                        required>
                 </div>
 
-                <div class="form__captcha">
-                    <label id="captcha-label">Сколько будет 5 + 3?</label>
-                    <input type="text" id="captcha-input" class="form__input" placeholder="Ответ" required>
+                <div class="form__captcha"
+                    style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 12px; margin-bottom: 20px;">
+                    <label id="captcha-label" style="display: block; margin-bottom: 10px; font-size: 0.9rem;">Проверка
+                        безопасности: 5 + 3 = ?</label>
+                    <input type="text" id="captcha-input" class="form__input" placeholder="Введите результат" required>
                 </div>
 
                 <div class="form__checkbox">
                     <input type="checkbox" id="agree" required>
-                    <label for="agree">Я согласен с условиями обработки данных</label>
+                    <label for="agree">Я принимаю <a href="#"
+                            style="color: var(--color-primary); text-decoration: underline;">политику
+                            конфиденциальности</a></label>
                 </div>
 
-                <button type="submit" class="btn btn--primary btn--block">Запросить доступ</button>
+                <button type="submit" class="btn btn--primary btn--block">Получить доступ к системе</button>
 
                 <div id="form-success" class="form__message form__message--success">
                     <i data-lucide="check-circle"></i>
-                    <span>Успешно! Мы скоро свяжемся с вами.</span>
+                    <span>Проверка пройдена. Доступ подтвержден! Ожидайте звонка.</span>
                 </div>
             </form>
         </div>
@@ -318,26 +340,29 @@
 
     <footer class="footer">
         <div class="container footer__grid">
-            <div class="footer__col">
-                <a href="./#home" class="logo logo--footer">
-                    <span class="logo__text">
-                        <?= $domainTitle ?>
-                    </span>
-                </a>
-                <p class="footer__description">
-                    Платформа года для тех, кто ценит передовую цифровую инфраструктуру и понятное обучение.
-                </p>
-            </div>
+<div class="footer__col">
+    <a href="./#home" class="logo logo--footer">
+        <span class="logo__icon"><i data-lucide="shield-half"></i></span>
+        <span class="logo__text">
+            <?= $domainTitle ?>
+        </span>
+    </a>
+    <p class="footer__description">
+        Глобальная экосистема для интеграции AI-решений и ускоренного профессионального роста. Создаем архитектуру
+        будущего, доступную сегодня.
+    </p>
+</div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
-                <ul class="footer__links">
-                    <li><a href="./#home">Главная</a></li>
-                    <li><a href="./#courses">Программы</a></li>
-                    <li><a href="./#tech">Технологии</a></li>
-                    <li><a href="./#about">О нас</a></li>
-                </ul>
-            </div>
+<div class="footer__col">
+    <h4 class="footer__title">Навигация</h4>
+    <ul class="footer__links">
+        <li><a href="./#home">Центр управления</a></li>
+        <li><a href="./#courses">Технологический стек</a></li>
+        <li><a href="./#tech">Инфраструктура</a></li>
+        <li><a href="./#about">Экспертиза</a></li>
+        <li><a href="./#faq">Поддержка</a></li>
+    </ul>
+</div>
 
             <div class="footer__col">
                 <h4 class="footer__title">Документы</h4>
@@ -379,15 +404,17 @@
         </div>
     </footer>
 <div class="mobile-menu" id="mobile-menu-overlay">
-    <div class="container">
+    <div class="container mobile-menu__container">
         <nav class="mobile-nav">
             <ul class="mobile-nav__list">
-                <li><a href="./#home" class="mobile-nav__link">Главная</a></li>
-                <li><a href="./#courses" class="mobile-nav__link">Программы</a></li>
-                <li><a href="./#tech" class="mobile-nav__link">Технологии</a></li>
-                <li><a href="./#about" class="mobile-nav__link">О нас</a></li>
-                <li><a href="./#faq" class="mobile-nav__link">FAQ</a></li>
-                <li><a href="./#contact" class="mobile-nav__link btn btn--primary">Связаться</a></li>
+                <li><a href="./#home" class="mobile-nav__link">Центр управления</a></li>
+                <li><a href="./#courses" class="mobile-nav__link">Технологический стек</a></li>
+                <li><a href="./#tech" class="mobile-nav__link">Инфраструктура</a></li>
+                <li><a href="./#about" class="mobile-nav__link">Экспертиза</a></li>
+                <li><a href="./#faq" class="mobile-nav__link">Support</a></li>
+                <li class="mobile-nav__cta">
+                    <a href="./#contact" class="btn btn--primary btn--lg">Запросить доступ</a>
+                </li>
             </ul>
         </nav>
     </div>

@@ -1,12 +1,17 @@
 :root {
-    --color-dark: #0F172A;
-    --color-primary: #3B82F6;
-    --color-accent: #60A5FA;
-    --color-text: #475569;
-    --color-white: #FFFFFF;
-    --color-bg: #F8FAFC;
-    --container-width: 1240px;
-    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --color-dark: #050505;
+    /* Глубокий черный */
+    --color-primary: #10B981;
+    /* Изумрудный (энергия и рост) */
+    --color-accent: #34D399;
+    /* Светло-зеленый для градиентов */
+    --color-text: #0f0f0f;
+    /* Мягкий серый текст */
+    --color-white: #706e6e;
+    --color-bg: #353434;
+    /* Фон чуть светлее черного */
+    --container-width: 1200px;
+    --transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 * {
