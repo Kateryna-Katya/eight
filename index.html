@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <?= $domainTitle ?> — Инновации на пальцах
+    </title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233B82F6'/%3E%3Cpath d='M16 8L23 12V20L16 24L9 20V12L16 8Z' fill='none' stroke='white' stroke-width='2.5' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='16' r='2' fill='white'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="./#home" class="logo">
+                <span class="logo__icon"><i data-lucide="layers"></i></span>
+                <span class="logo__text">
+                    <?= $domainTitle ?>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="./#home" class="nav__link">Главная</a></li>
+                    <li><a href="./#courses" class="nav__link">Программы</a></li>
+                    <li><a href="./#tech" class="nav__link">Технологии</a></li>
+                    <li><a href="./#about" class="nav__link">О нас</a></li>
+                    <li><a href="./#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <a href="./#contact" class="btn btn--primary header__btn">
+                <span>Связаться</span>
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <button class="burger" id="burger-btn" aria-label="Menu">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+<section class="hero" id="home">
+    <div class="hero__bg" id="hero-canvas-container">
+        <canvas id="hero-canvas"></canvas>
+    </div>
+
+    <div class="container hero__container">
+        <div class="hero__content">
+            <div class="badge fade-in">Технология нового поколения</div>
+            <h1 class="hero__title fade-in">
+                Инновации <span class="text-gradient">на пальцах</span> — учитесь будущему сегодня
+            </h1>
+            <p class="hero__subtitle fade-in">
+                Переосмыслите подход к развитию. Платформа года, объединяющая AI-инструменты для реальных задач и
+                пошаговый путь, понятный каждому.
+            </p>
+            <div class="hero__btns fade-in">
+                <a href="#contact" class="btn btn--primary btn--lg">Начать сейчас</a>
+                <a href="#about" class="btn btn--outline">Узнать детали</a>
+            </div>
+        </div>
+
+        <div class="hero__viz fade-in-right">
+            <div class="viz-card">
+                <div class="viz-card__icon"><i data-lucide="cpu"></i></div>
+                <div class="viz-card__info">
+                    <span class="viz-card__label">Infrastructure</span>
+                    <span class="viz-card__value">Active EU</span>
+                </div>
+            </div>
+            <div class="hero__image-wrapper">
+                <img src="/img/three.jpg" alt="Innovation" class="hero__img">
+                <div class="hero__floating-element"></div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="programs" id="courses">
+    <div class="programs__bg" style="background-image: url('/img/two.jpg');"></div>
+    <div class="programs__overlay"></div>
+
+    <div class="container programs__container">
+        <div class="programs__content">
+            <div class="badge badge--light fade-in">Стратегия роста</div>
+            <h2 class="section-title text-white fade-in">
+                Программы, которые меняют правила игры
+            </h2>
+            <p class="section-subtitle text-gray-300 fade-in">
+                Откройте новые возможности с технологиями нового поколения. Наши методики доказали эффективность и
+                позволяют построить карьеру, которая работает на вас.
+            </p>
+
+            <ul class="programs__list text-white fade-in-right">
+                <li class="programs__item">
+                    <i data-lucide="brain-circuit" class="programs__icon"></i>
+                    <div>
+                        <h3 class="programs__item-title">AI-инструменты для реальных задач</h3>
+                        <p class="programs__item-desc">Практики, применимые уже сегодня для автоматизации и роста.</p>
+                    </div>
+                </li>
+                <li class="programs__item">
+                    <i data-lucide="blocks" class="programs__icon"></i>
+                    <div>
+                        <h3 class="programs__item-title">Передовая цифровая инфраструктура</h3>
+                        <p class="programs__item-desc">Пошаговый путь к пониманию сложных систем без опыта.</p>
+                    </div>
+                </li>
+                <li class="programs__item">
+                    <i data-lucide="trending-up" class="programs__icon"></i>
+                    <div>
+                        <h3 class="programs__item-title">Технология для пассивного дохода</h3>
+                        <p class="programs__item-desc">Оцените перспективы проекта и расширьте горизонты развития.</p>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="fade-in" style="margin-top: 40px;">
+                <a href="#contact" class="btn btn--primary btn--lg">
+                    Оценить перспективы
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="tech" id="tech">
+    <div class="container">
+        <div class="tech__header">
+            <div class="badge fade-up">Инновационная технология</div>
+            <h2 class="section-title fade-up">Решения, которые <span class="text-gradient">меняют правила</span> игры
+            </h2>
+        </div>
+
+        <div class="tech__grid">
+            <div class="tech-card fade-up">
+                <div class="tech-card__icon"><i data-lucide="cpu"></i></div>
+                <h3 class="tech-card__title">AI-инструменты</h3>
+                <p class="tech-card__text">Интеграция нейросетей для решения реальных задач бизнеса и обучения без
+                    лишней сложности.</p>
+            </div>
+
+            <div class="tech-card fade-up" style="transition-delay: 0.1s;">
+                <div class="tech-card__icon"><i data-lucide="shield-check"></i></div>
+                <h3 class="tech-card__title">Безопасная среда</h3>
+                <p class="tech-card__text">Передовая цифровая инфраструктура, защищающая ваши данные на всех этапах
+                    взаимодействия.</p>
+            </div>
+
+            <div class="tech-card fade-up" style="transition-delay: 0.2s;">
+                <div class="tech-card__icon"><i data-lucide="cloud-lightning"></i></div>
+                <h3 class="tech-card__title">Облачный старт</h3>
+                <p class="tech-card__text">Подключение занимает 2 минуты. Доступ к платформе открыт из любой точки
+                    Европы 24/7.</p>
+            </div>
+
+            <div class="tech-card fade-up" style="transition-delay: 0.3s;">
+                <div class="tech-card__icon"><i data-lucide="database"></i></div>
+                <h3 class="tech-card__title">Big Data Анализ</h3>
+                <p class="tech-card__text">Методологии, доказавшие эффективность в управлении большими массивами
+                    информации.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="about" id="about">
+    <div class="container about__container">
+        <div class="about__image fade-up">
+            <img src="/img/one.jpg" alt="Our Mission">
+            <div class="about__experience">
+                <span class="about__exp-number">10+</span>
+                <span class="about__exp-text">Лет опыта в IT</span>
+            </div>
+        </div>
+
+        <div class="about__content">
+            <div class="badge fade-up">Проверенный партнер</div>
+            <h2 class="section-title fade-up">Постройте карьеру, которая <span class="text-gradient">работает на
+                    вас</span></h2>
+            <p class="about__text fade-up">
+                <?= $domainTitle ?> — это больше, чем просто образовательная платформа. Мы создали среду, где передовая
+                цифровая инфраструктура встречается с человеческим подходом к обучению.
+            </p>
+            <p class="about__text fade-up">
+                Наш пошаговый путь понятен каждому: от новичка до профи. Мы предлагаем решения, которые меняют правила
+                игры в индустрии, обеспечивая экспертную поддержку на всех этапах вашего развития.
+            </p>
+
+            <div class="about__stats grid-2 fade-up">
+                <div class="stat-item">
+                    <h4 class="stat-item__title">Легко разобраться</h4>
+                    <p class="stat-item__desc">Без опыта и лишней теории.</p>
+                </div>
+                <div class="stat-item">
+                    <h4 class="stat-item__title">Поддержка</h4>
+                    <p class="stat-item__desc">Эксперты на связи 24/7.</p>
+                </div>
+            </div>
+
+            <div class="fade-up">
+                <a href="#contact" class="btn btn--primary">Бесплатная консультация</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="faq__header text-center">
+            <div class="badge fade-up">Информационные фразы</div>
+            <h2 class="section-title fade-up">Популярные вопросы</h2>
+            <p class="section-subtitle fade-up">Детали на сайте и экспертная поддержка на всех этапах вашего обучения.
+            </p>
+        </div>
+
+        <div class="faq__grid fade-up">
+            <div class="faq-item">
+                <button class="faq-item__trigger">
+                    <span>Как быстро я смогу начать обучение?</span>
+                    <i data-lucide="plus"></i>
+                </button>
+                <div class="faq-item__content">
+                    <p>Подключение занимает всего 2 минуты. Доступ к платформе открыт сразу после регистрации, и вы
+                        сможете оценить перспективы проекта без задержек.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-item__trigger">
+                    <span>Нужен ли предварительный опыт в IT?</span>
+                    <i data-lucide="plus"></i>
+                </button>
+                <div class="faq-item__content">
+                    <p>Нет, в нашей программе легко разобраться без опыта. Мы предлагаем пошаговый путь, понятный
+                        каждому, с использованием AI-инструментов для реальных задач.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-item__trigger">
+                    <span>Доступна ли платформа в моей стране?</span>
+                    <i data-lucide="plus"></i>
+                </button>
+                <div class="faq-item__content">
+                    <p>На данный момент платформа уже доступна в Европе. Предложение активно только в странах ЕС,
+                        включая Францию и Германию.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-item__trigger">
+                    <span>Предусмотрена ли поддержка в процессе?</span>
+                    <i data-lucide="plus"></i>
+                </button>
+                <div class="faq-item__content">
+                    <p>Да, экспертная поддержка на всех этапах — наше ключевое преимущество. Вы можете получить
+                        бесплатную консультацию по всем вопросам в любое время.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container contact__container">
+        <div class="contact__info fade-up">
+            <h2 class="section-title">Готовы <span class="text-gradient">начать?</span></h2>
+            <p class="contact__desc">Оставьте заявку на бесплатную консультацию, и наши эксперты свяжутся с вами в
+                ближайшее время.</p>
+
+            <div class="contact__card">
+                <i data-lucide="info"></i>
+                <p>Ваши данные под защитой. Мы используем методологии, доказавшие эффективность в безопасности.</p>
+            </div>
+        </div>
+
+        <div class="contact__form-wrapper fade-up">
+            <form id="main-form" class="form">
+                <div class="form__group">
+                    <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" name="email" class="form__input" placeholder="Email" required>
+                </div>
+                <div class="form__group">
+                    <input type="tel" name="phone" class="form__input" id="phone-input" placeholder="Телефон" required
+                        title="Только цифры">
+                </div>
+
+                <div class="form__captcha">
+                    <label id="captcha-label">Сколько будет 5 + 3?</label>
+                    <input type="text" id="captcha-input" class="form__input" placeholder="Ответ" required>
+                </div>
+
+                <div class="form__checkbox">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">Я согласен с условиями обработки данных</label>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--block">Запросить доступ</button>
+
+                <div id="form-success" class="form__message form__message--success">
+                    <i data-lucide="check-circle"></i>
+                    <span>Успешно! Мы скоро свяжемся с вами.</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="./#home" class="logo logo--footer">
+                    <span class="logo__text">
+                        <?= $domainTitle ?>
+                    </span>
+                </a>
+                <p class="footer__description">
+                    Платформа года для тех, кто ценит передовую цифровую инфраструктуру и понятное обучение.
+                </p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__links">
+                    <li><a href="./#home">Главная</a></li>
+                    <li><a href="./#courses">Программы</a></li>
+                    <li><a href="./#tech">Технологии</a></li>
+                    <li><a href="./#about">О нас</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Документы</h4>
+                <ul class="footer__links">
+                    <li><a href="./privacy.php">Privacy Policy</a></li>
+                    <li><a href="./cookies.php">Cookie Policy</a></li>
+                    <li><a href="./terms.php">Terms of Service</a></li>
+                    <li><a href="./return.php">Return Policy</a></li>
+                    <li><a href="./disclaimer.php">Disclaimer</a></li>
+                    <li><a href="./contact.php">Contact Us</a></li>
+                    <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <ul class="footer__contact-info">
+                    <li>
+                        <i data-lucide="phone"></i>
+                        <a href="tel:+33189480625">+33 1 89 48 06 25</a>
+                    </li>
+                    <li>
+                        <i data-lucide="mail"></i>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
+                            <?= $fullDomain ?>
+                        </a>
+                    </li>
+                    <li>
+                        <i data-lucide="map-pin"></i>
+                        <span>15 Rue de la Pompe, 75116 Paris, France</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <p>&copy; 2026
+                <?= $domainTitle ?>. Платформа уже доступна в Европе.
+            </p>
+        </div>
+    </footer>
+<div class="mobile-menu" id="mobile-menu-overlay">
+    <div class="container">
+        <nav class="mobile-nav">
+            <ul class="mobile-nav__list">
+                <li><a href="./#home" class="mobile-nav__link">Главная</a></li>
+                <li><a href="./#courses" class="mobile-nav__link">Программы</a></li>
+                <li><a href="./#tech" class="mobile-nav__link">Технологии</a></li>
+                <li><a href="./#about" class="mobile-nav__link">О нас</a></li>
+                <li><a href="./#faq" class="mobile-nav__link">FAQ</a></li>
+                <li><a href="./#contact" class="mobile-nav__link btn btn--primary">Связаться</a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<div class="cookie-popup" id="cookie-popup">
+    <div class="cookie-popup__container">
+        <div class="cookie-popup__text">
+            Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
+                политике</a>.
+        </div>
+        <button class="btn btn--primary btn--sm" id="cookie-accept">Принять</button>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
